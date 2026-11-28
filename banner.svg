@@ -22,22 +22,22 @@
   <text x="472" y="162" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="72" font-weight="800" fill="#ffffff" letter-spacing="-2">forkit</text>
 
   <!-- Tagline -->
-  <text x="472" y="204" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="22" font-weight="400" fill="#5BFFA0" letter-spacing="0.5">The Reasoning Layer for Agent Swarms</text>
+  <text x="472" y="204" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="22" font-weight="400" fill="#5BFFA0" letter-spacing="0.5">Where a thousand agents work as one.</text>
 
   <!-- Separator line -->
   <line x1="460" y1="125" x2="460" y2="215" stroke="#5BFFA0" stroke-width="2" opacity="0.3"/>
 
   <!-- Stat pills -->
   <g transform="translate(472, 230)">
-    <rect x="0" y="0" width="100" height="28" rx="6" fill="#5BFFA0" fill-opacity="0.12" stroke="#5BFFA0" stroke-opacity="0.3" stroke-width="1"/>
-    <text x="50" y="19" font-family="monospace" font-size="12" font-weight="600" fill="#5BFFA0" text-anchor="middle">7 MCP tools</text>
-  </g>
-  <g transform="translate(584, 230)">
-    <rect x="0" y="0" width="120" height="28" rx="6" fill="#5BFFA0" fill-opacity="0.12" stroke="#5BFFA0" stroke-opacity="0.3" stroke-width="1"/>
-    <text x="60" y="19" font-family="monospace" font-size="12" font-weight="600" fill="#5BFFA0" text-anchor="middle">99% token savings</text>
-  </g>
-  <g transform="translate(716, 230)">
     <rect x="0" y="0" width="130" height="28" rx="6" fill="#5BFFA0" fill-opacity="0.12" stroke="#5BFFA0" stroke-opacity="0.3" stroke-width="1"/>
-    <text x="65" y="19" font-family="monospace" font-size="12" font-weight="600" fill="#5BFFA0" text-anchor="middle">~250ms handoffs</text>
+    <text x="65" y="19" font-family="monospace" font-size="12" font-weight="600" fill="#5BFFA0" text-anchor="middle">any coding agent</text>
+  </g>
+  <g transform="translate(614, 230)">
+    <rect x="0" y="0" width="160" height="28" rx="6" fill="#5BFFA0" fill-opacity="0.12" stroke="#5BFFA0" stroke-opacity="0.3" stroke-width="1"/>
+    <text x="80" y="19" font-family="monospace" font-size="12" font-weight="600" fill="#5BFFA0" text-anchor="middle">1,000-agent fan-outs</text>
+  </g>
+  <g transform="translate(786, 230)">
+    <rect x="0" y="0" width="160" height="28" rx="6" fill="#5BFFA0" fill-opacity="0.12" stroke="#5BFFA0" stroke-opacity="0.3" stroke-width="1"/>
+    <text x="80" y="19" font-family="monospace" font-size="12" font-weight="600" fill="#5BFFA0" text-anchor="middle">plans people approve</text>
   </g>
 </svg>

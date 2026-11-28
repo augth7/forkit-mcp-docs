@@ -5,13 +5,13 @@ Forkit is a hosted service — the server source is not open. This repository co
 ## How to Contribute
 
 ### Report a bug or request a feature
-Open an issue: https://github.com/forkit-mcp/docs/issues
+Open an issue: https://github.com/augth7/forkit-mcp-docs/issues
 
 Please include:
 - What you were trying to do
 - What happened vs. what you expected
 - Your MCP client (Claude Code, Cursor, etc.) and version
-- Relevant `execute_code` output or error message
+- The command or page, and the error you saw (leave out keys and tokens)
 
 ### Improve the docs
 
