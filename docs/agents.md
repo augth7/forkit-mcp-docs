@@ -1,5 +1,7 @@
 # Any agent
 
+The hook script and CLI are open source: [augth7/forkit-cli](https://github.com/augth7/forkit-cli). What they send: [DATA.md](https://github.com/augth7/forkit-cli/blob/main/DATA.md).
+
 Forkit works with agents in three ways. Use the first that your agent supports.
 
 ## Hooks (Claude Code, Codex, Cursor, Gemini CLI, Copilot)

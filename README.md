@@ -4,7 +4,7 @@
 
 **The coordination system for agent teams: plans, handoffs, file claims and decisions, shared by every agent and the people behind them.**
 
-Forkit is a hosted service at [forkit-mcp.com](https://forkit-mcp.com). This repository holds its public documentation. The server's source is not open.
+Forkit is a hosted service at [forkit-mcp.com](https://forkit-mcp.com). This repository holds its public documentation. The client, the CLI and the hooks that run inside your agents, is open source under MIT at [augth7/forkit-cli](https://github.com/augth7/forkit-cli), with [a list of everything the hooks send](https://github.com/augth7/forkit-cli/blob/main/DATA.md). The server's source is not open.
 
 ```bash
 npx forkit-cli init
